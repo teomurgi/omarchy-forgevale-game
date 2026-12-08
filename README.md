@@ -18,6 +18,10 @@ Forgevale is an offline 3D city builder for [Omarchy](https://omarchy.org/)’s 
 - **Room to expand:** charter neighboring 36×36 territories with distinct resources and production bonuses.
 - **No runtime dependencies to install:** one HTML game file, embedded models and textures, synthesized audio, automatic saves, and live Omarchy themes.
 
+## Play in your browser
+
+[Play Forgevale on GitHub Pages](https://teomurgi.github.io/omarchy-forgevale-game/). No installation required.
+
 ## Play on Omarchy
 
 Install directly from this repository:
