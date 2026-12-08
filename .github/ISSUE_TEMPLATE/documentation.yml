@@ -1,0 +1,32 @@
+name: Documentation improvement
+description: Fix unclear, missing, or outdated project documentation
+title: "[Docs]: "
+labels: [documentation]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Document or section
+      description: Name the file, section, or URL that needs attention.
+      placeholder: CONTRIBUTING.md — Development setup
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What should change?
+      description: Explain what is wrong, missing, or difficult to understand.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording or approach
+      description: Optional, but concrete suggestions help reviewers.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Check
+      options:
+        - label: I searched existing issues and pull requests for a duplicate.
+          required: true

@@ -1,0 +1,63 @@
+name: Bug report
+description: Report a reproducible gameplay, rendering, or installation problem
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please use a fresh `#seed=1` test when possible; it will not touch your real saved city.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+      placeholder: After connecting a sawmill to the market, ...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include starting difficulty, selected building/tool, and exact keys or clicks.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Forgevale version
+      description: Git commit, release, or installation date.
+      placeholder: main at abc1234
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Omarchy version, browser/WebView, GPU, and screen resolution.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console errors
+      description: Paste relevant console output. Do not include personal save data or credentials.
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recording
+      description: Attach evidence for visual, UI, or traffic problems.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues for a duplicate.
+          required: true
+        - label: This is not a security vulnerability (those must be reported privately).
+          required: true

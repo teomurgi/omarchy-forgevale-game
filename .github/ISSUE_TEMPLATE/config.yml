@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/teomurgi/omarchy-forgevale-game/security/advisories/new
+    about: Report security issues privately. Do not open a public issue.
+  - name: Contribution guide
+    url: https://github.com/teomurgi/omarchy-forgevale-game/blob/main/CONTRIBUTING.md
+    about: Read the setup, testing, and pull-request instructions.
