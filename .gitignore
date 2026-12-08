@@ -1,0 +1,14 @@
+# Blender backup files
+*.blend1
+*.blend2
+*.blend@
+
+# Local headless test & scratch files
+scratch.html
+.playwright-cli/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*~
+*.swp
